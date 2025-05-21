@@ -42,3 +42,4 @@ test/test-cli-output/
 !.vscode/launch.json
 !.vscode/extensions.json
 
+**/.DS_Store
